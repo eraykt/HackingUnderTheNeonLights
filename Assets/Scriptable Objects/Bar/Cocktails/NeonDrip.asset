@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65c0a50bc0208824aa4ad674d793b3cf, type: 3}
+  m_Name: NeonDrip
+  m_EditorClassIdentifier: 
+  cocktailName: Neon Drip
+  icon: {fileID: 21300000, guid: 208103a96e2f6e543b6588cce7add087, type: 3}
+  containerType: 0
+  steps:
+  - ingredient: {fileID: 11400000, guid: 27d8a711023533e4eacf78fde133a549, type: 2}
+    amount: 15
+    isOrderImportant: 0
+  - ingredient: {fileID: 11400000, guid: 5253c766ddca66941bd38021add5e787, type: 2}
+    amount: 15
+    isOrderImportant: 0

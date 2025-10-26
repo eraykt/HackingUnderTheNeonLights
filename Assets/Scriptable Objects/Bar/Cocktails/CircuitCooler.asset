@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65c0a50bc0208824aa4ad674d793b3cf, type: 3}
+  m_Name: CircuitCooler
+  m_EditorClassIdentifier: 
+  cocktailName: Circuit Cooler
+  icon: {fileID: 21300000, guid: 7087e3e0cd4cc114db022708eb418720, type: 3}
+  containerType: 0
+  steps:
+  - ingredient: {fileID: 11400000, guid: 27d8a711023533e4eacf78fde133a549, type: 2}
+    amount: 12
+    isOrderImportant: 0
+  - ingredient: {fileID: 11400000, guid: ab1a5ae11b2cc9b479ea11061db88b40, type: 2}
+    amount: 18
+    isOrderImportant: 0
+  - ingredient: {fileID: 11400000, guid: eea9a86a004022b43bcd3a1703786928, type: 2}
+    amount: 2
+    isOrderImportant: 0
+  - ingredient: {fileID: 11400000, guid: caedd3a48c9559649a820a37d9f15870, type: 2}
+    amount: 0
+    isOrderImportant: 1

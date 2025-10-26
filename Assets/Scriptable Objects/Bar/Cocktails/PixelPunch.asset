@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65c0a50bc0208824aa4ad674d793b3cf, type: 3}
+  m_Name: PixelPunch
+  m_EditorClassIdentifier: 
+  cocktailName: Pixel Punch
+  icon: {fileID: 21300000, guid: c68c5af1a3e3ce74a8491faf01e51ec8, type: 3}
+  containerType: 0
+  steps:
+  - ingredient: {fileID: 11400000, guid: 5253c766ddca66941bd38021add5e787, type: 2}
+    amount: 10
+    isOrderImportant: 0
+  - ingredient: {fileID: 11400000, guid: ab1a5ae11b2cc9b479ea11061db88b40, type: 2}
+    amount: 10
+    isOrderImportant: 0
+  - ingredient: {fileID: 11400000, guid: e6f4dd25cc80a7142944158e8714cb96, type: 2}
+    amount: 5
+    isOrderImportant: 0
+  - ingredient: {fileID: 11400000, guid: cf0e06e7fdc1a6d4891a7116c893ad38, type: 2}
+    amount: 0
+    isOrderImportant: 1
